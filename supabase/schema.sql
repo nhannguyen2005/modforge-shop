@@ -323,11 +323,18 @@ create policy "Admins manage profiles"
   using ((select private.is_admin()))
   with check ((select private.is_admin()));
 
--- Products & Releases
+-- Products & Releases (tách riêng anon/authenticated để anon không gọi private.is_admin())
 drop policy if exists "Public read published products" on public.products;
-create policy "Public read published products"
+drop policy if exists "Anon read published products" on public.products;
+create policy "Anon read published products"
   on public.products for select
-  to anon, authenticated
+  to anon
+  using (is_published = true);
+
+drop policy if exists "Authenticated read published products or admin" on public.products;
+create policy "Authenticated read published products or admin"
+  on public.products for select
+  to authenticated
   using (is_published = true or (select private.is_admin()));
 
 drop policy if exists "Admin manage products" on public.products;
@@ -351,9 +358,23 @@ create policy "Admin delete products"
   using ((select private.is_admin()));
 
 drop policy if exists "Public read releases of published products" on public.product_releases;
-create policy "Public read releases of published products"
+drop policy if exists "Anon read releases of published products" on public.product_releases;
+create policy "Anon read releases of published products"
   on public.product_releases for select
-  to anon, authenticated
+  to anon
+  using (
+    exists (
+      select 1
+      from public.products p
+      where p.id = product_id
+        and p.is_published = true
+    )
+  );
+
+drop policy if exists "Authenticated read releases or admin" on public.product_releases;
+create policy "Authenticated read releases or admin"
+  on public.product_releases for select
+  to authenticated
   using (
     exists (
       select 1
@@ -1141,6 +1162,66 @@ end
 $$;
 
 -- ============================================================================
--- G. KÍCH HOẠT QUẢN TRỊ VIÊN ĐẦU TIÊN (Chạy 1 lần sau khi đăng ký tài khoản Admin trên web)
+-- G. PHÂN QUYỀN BẢNG TỐI THIỂU (Least-Privilege Table Grants cho Postgres 17 / Supabase API)
+-- ============================================================================
+revoke all on table
+  public.profiles,
+  public.products,
+  public.product_releases,
+  public.coupons,
+  public.orders,
+  public.order_items,
+  public.user_library,
+  public.deposit_requests,
+  public.wallet_transactions,
+  public.shop_settings,
+  public.support_tickets
+from public, anon, authenticated;
+
+grant all on table
+  public.profiles,
+  public.products,
+  public.product_releases,
+  public.coupons,
+  public.orders,
+  public.order_items,
+  public.user_library,
+  public.deposit_requests,
+  public.wallet_transactions,
+  public.shop_settings,
+  public.support_tickets
+to service_role;
+
+grant select on table
+  public.shop_settings,
+  public.products,
+  public.product_releases
+to anon;
+
+grant select on table
+  public.orders,
+  public.order_items,
+  public.user_library,
+  public.wallet_transactions
+to authenticated;
+
+grant select, update on table
+  public.profiles,
+  public.shop_settings
+to authenticated;
+
+grant select, insert, update on table
+  public.deposit_requests
+to authenticated;
+
+grant select, insert, update, delete on table
+  public.products,
+  public.product_releases,
+  public.coupons,
+  public.support_tickets
+to authenticated;
+
+-- ============================================================================
+-- H. KÍCH HOẠT QUẢN TRỊ VIÊN ĐẦU TIÊN (Chạy 1 lần sau khi đăng ký tài khoản Admin trên web)
 -- ============================================================================
 -- update public.profiles set role = 'admin' where email = 'email_admin_cua_ban@domain.vn';
