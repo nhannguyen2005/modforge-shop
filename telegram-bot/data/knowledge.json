@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "kb-greeting",
+      "topic": "Chào hỏi & Mở đầu tư vấn",
+      "patterns": [
+        "xin chao",
+        "hello",
+        "chao shop",
+        "chao admin",
+        "co ai khong",
+        "tu van giup",
+        "can tu van",
+        "hi",
+        "alo"
+      ],
+      "answerHtml": "👋 <b>Xin chào! Trợ lý tự động ModForge sẵn sàng hỗ trợ bạn 24/7.</b>\n\nBạn đang quan tâm đến nhóm nào?\n• <b>Tool MMO</b> (AirdropFlow, GhostProfile Anti-Detect, NetPulse Proxy)\n• <b>Mod Game &amp; Auto Script</b> (Vanguard HUD/FPS, Chronos Macro, Arcadia Loader)\n• <b>Nạp ví VietQR</b>, kiểm tra trạng thái hoặc hỗ trợ cài đặt\n\nHãy nhắn thẳng câu hỏi (ví dụ: <i>\"tool chạy nhiều ví giá bao nhiêu\"</i>) hoặc chọn nút bên dưới!",
+      "quickAction": "products",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-pricing-lifetime",
+      "topic": "Chính sách giá & Bản quyền trọn đời",
+      "patterns": [
+        "gia bao nhieu",
+        "gia sao",
+        "bang gia",
+        "mua vinh vien",
+        "thue thang",
+        "gia han",
+        "ban quyen",
+        "tra phi hang thang",
+        "mua 1 lan",
+        "mua mot lan"
+      ],
+      "answerHtml": "<b>💎 Chính sách giá &amp; Bản quyền tại ModForge:</b>\n• Tất cả sản phẩm đều bán theo mô hình <b>mua 1 lần, sở hữu vĩnh viễn</b> — KHÔNG thu phí gia hạn hàng tháng.\n• Giá hiện dao động từ <b>190.000 ₫ – 890.000 ₫</b> tùy sản phẩm (có giảm thêm khi dùng mã Coupon).\n• Sau khi mua, bạn được tải miễn phí mọi bản cập nhật phiên bản mới (v2, v3, v4...) trọn đời trong Kho Tool.\n\nBấm <b>Xem danh mục Tool</b> để xem giá chi tiết từng phần mềm!",
+      "quickAction": "products",
+      "source": "pretrained",
+      "hitCount": 2,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-recommend-mmo",
+      "topic": "Tư vấn chọn Tool MMO (Airdrop / Multi-Account / Proxy)",
+      "patterns": [
+        "tool mmo",
+        "chay airdrop",
+        "lam airdrop",
+        "chay nhieu vi",
+        "nuoi tai khoan",
+        "anti detect",
+        "antidetect",
+        "trinh duyet sach",
+        "check proxy",
+        "xoay ip",
+        "tu dong hoa trinh duyet"
+      ],
+      "answerHtml": "<b>⚡ Gợi ý bộ Tool MMO tối ưu nhất hiện tại:</b>\n\n1. <b>AirdropFlow Multi-Wallet Runner (490.000 ₫)</b> — Chạy đa luồng 60+ profile testnet/MMO, xoay proxy tự động, giả lập thao tác người thật.\n2. <b>GhostProfile Anti-Detect Core (890.000 ₫)</b> — Tạo không giới hạn hồ sơ trình duyệt sạch Canvas/WebGL/AudioContext, mua 1 lần không tốn phí thuê tháng.\n3. <b>NetPulse Proxy Rotator &amp; Checker (190.000 ₫)</b> — Lọc 10.000+ HTTP/SOCKS5 proxy siêu tốc, phát hiện IP bẩn và xuất thẳng cho tool MMO.\n\n💡 <i>Mẹo tiết kiệm: Mua combo từ 600k nhập mã</i> <code>PRO20</code> <i>được giảm ngay 20% (tối đa 250.000 ₫)!</i>",
+      "quickAction": "products",
+      "source": "pretrained",
+      "hitCount": 2,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-recommend-game",
+      "topic": "Tư vấn chọn Mod Game & Auto Script",
+      "patterns": [
+        "mod game",
+        "tang fps",
+        "toi uu fps",
+        "mod hud",
+        "game ban sung",
+        "auto farm",
+        "auto click",
+        "macro game",
+        "treo may",
+        "nap mod",
+        "mmorpg"
+      ],
+      "answerHtml": "<b>🎮 Gợi ý Mod Game &amp; Auto Script nổi bật:</b>\n\n1. <b>Vanguard Tactical HUD &amp; FPS Pack (290.000 ₫ — 🟢 Undetected)</b> — Tăng ổn định 1% Low FPS, 12 preset HUD chiến thuật, gỡ sạch file gốc 1 nút bấm.\n2. <b>Chronos Low-Level Macro Engine (320.000 ₫)</b> — Auto chuột phím độ trễ &lt;1ms, nhận diện ảnh OpenCV tự farm MMORPG, gửi ảnh cảnh báo Telegram.\n3. <b>Arcadia UI Overhaul &amp; Mod Loader (240.000 ₫)</b> — Nạp nhiều mod bằng Virtual File System không hỏng thư mục game gốc.\n\n👉 Kiểm tra bảng trạng thái live trước khi mua bằng nút bên dưới.",
+      "quickAction": "status",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-deposit-vietqr",
+      "topic": "Hướng dẫn nạp ví VietQR & Thanh toán",
+      "patterns": [
+        "nap tien",
+        "nap vi",
+        "chuyen khoan",
+        "vietqr",
+        "so tai khoan",
+        "thanh toan",
+        "cach mua",
+        "mua nhu the nao",
+        "ngan hang",
+        "momo"
+      ],
+      "answerHtml": "<b>💳 Hướng dẫn Nạp ví VietQR &amp; Mua hàng trong 1 phút:</b>\n1. Gõ <code>/nap 200000</code> (hoặc bấm nút <b>Tạo mã VietQR</b> bên dưới) để nhận mã QR điền sẵn số tiền &amp; nội dung.\n2. Mở app ngân hàng bất kỳ (hỗ trợ Napas 24/7), quét QR và <b>giữ nguyên nội dung chuyển khoản</b>.\n3. Bấm nút <b>✅ Tôi đã chuyển khoản</b> — Admin sẽ duyệt cộng số dư ngay lập tức.\n4. Vào website shop chọn tool, nhập mã giảm giá và thanh toán bằng số dư ví để mở khóa tải ngay!",
+      "quickAction": "deposit",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-transfer-issue",
+      "topic": "Quên ghi nội dung chuyển khoản / Chưa cộng tiền",
+      "patterns": [
+        "quen ghi noi dung",
+        "sai noi dung",
+        "chuyen nham",
+        "chua thay cong tien",
+        "chua cong vi",
+        "nap lau qua",
+        "chuyen khoan roi",
+        "cho duyet lau"
+      ],
+      "answerHtml": "<b>🛟 Xử lý nạp tiền bị sai/quên nội dung chuyển khoản:</b>\nĐừng lo, tiền của bạn luôn an toàn 100%!\n\nHãy gửi ngay tin nhắn theo mẫu:\n<code>/hotro Email tài khoản + Số tiền đã chuyển + Mã giao dịch ngân hàng</code>\n\nAdmin sẽ đối soát sao kê ngân hàng và cộng thủ công vào ví của bạn trong vài phút.",
+      "quickAction": "ticket",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-download-updates",
+      "topic": "Cách tải file, xem Changelog & kiểm định SHA-256",
+      "patterns": [
+        "tai o dau",
+        "tai file",
+        "link tai",
+        "download",
+        "cap nhat",
+        "ban moi nhat",
+        "changelog",
+        "sha256",
+        "ma bam",
+        "kho tool"
+      ],
+      "answerHtml": "<b>📥 Hướng dẫn tải tệp cài đặt &amp; cập nhật phiên bản:</b>\n• Đăng nhập website shop và mở mục <b>Kho đã mua (/kho-tool)</b>.\n• Bấm <b>Tải phiên bản mới nhất</b> hoặc mở mục <b>Phiên bản</b> để xem changelog và tải các bản build cũ hơn.\n• Đối chiếu mã <b>SHA-256</b> bằng lệnh PowerShell: <code>Get-FileHash ten_file.zip</code> để xác thực tệp nguyên vẹn.\n• Trên Telegram, vào mục <b>Ví (/vi)</b> lấy mã 1 lần rồi chạy <code>/lienket MÃ_LIÊN_KẾT</code> và gõ <code>/khotool</code> để xem nhanh các tool bạn đang sở hữu.",
+      "quickAction": "account",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-safety-undetected",
+      "topic": "Độ an toàn, Undetected & Trạng thái bảo trì",
+      "patterns": [
+        "undetected",
+        "an toan",
+        "bi ban",
+        "khoa tai khoan game",
+        "bao tri",
+        "trang thai",
+        "con chay duoc khong",
+        "co bi phat hien khong",
+        "co virus khong"
+      ],
+      "answerHtml": "<b>🛡️ Minh bạch trạng thái &amp; An toàn tệp tin:</b>\n• Mọi sản phẩm đều có bảng trạng thái theo thời gian thực: <b>🟢 Undetected</b> (ổn định), <b>🟡 Updating</b> (đang đồng bộ bản vá), <b>🔴 Maintenance</b> (bảo trì).\n• Toàn bộ gói phát hành đều công khai mã kiểm định <b>SHA-256</b> và ghi chú thay đổi rõ ràng.\n• Khuyến nghị kiểm tra trạng thái <b>🟢 Undetected</b> trước khi dùng bản mod game sau mỗi lần game cập nhật lớn.",
+      "quickAction": "status",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-troubleshooting",
+      "topic": "Khắc phục lỗi không mở được Tool / Windows Defender / .NET",
+      "patterns": [
+        "khong mo duoc",
+        "loi cai dat",
+        "windows defender",
+        "defender chan",
+        "bi xoa file",
+        "thieu dotnet",
+        "loi .net",
+        "crash",
+        "vang game",
+        "man hinh trang",
+        "loi proxy"
+      ],
+      "answerHtml": "<b>🛠️ 4 bước khắc phục nhanh 95% lỗi cài đặt trên Windows:</b>\n1. <b>Giải nén toàn bộ file .zip</b> ra một thư mục riêng (không chạy trực tiếp trong WinRAR/7-Zip).\n2. Cài đủ <b>.NET Desktop Runtime 8.0 (x64)</b> và <b>Visual C++ Redistributable 2015–2022</b>.\n3. Nếu Windows Defender báo nhầm với file đóng gói bảo vệ mã nguồn, hãy đối chiếu đúng mã <b>SHA-256</b> từ shop rồi thêm thư mục tool vào danh sách loại trừ.\n4. Chuột phải chọn <b>Run as Administrator</b> đối với Macro Engine / Mod Loader.\n\nVẫn gặp lỗi? Gõ <code>/hotro [mô tả lỗi + tên tool]</code> để kỹ thuật viên hỗ trợ UltraViewer/AnyDesk!",
+      "quickAction": "ticket",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-coupons-dealer",
+      "topic": "Mã giảm giá (Coupon), Combo & Hợp tác Đại lý",
+      "patterns": [
+        "ma giam gia",
+        "coupon",
+        "voucher",
+        "khuyen mai",
+        "giam gia",
+        "sale",
+        "mua nhieu",
+        "dai ly",
+        "cong tac vien",
+        "reseller"
+      ],
+      "answerHtml": "<b>🎟️ Ưu đãi Coupon &amp; Chính sách Cộng tác viên:</b>\n• Khách mới &amp; đơn lẻ có thể nhập mã trực tiếp trong ngăn Giỏ hàng trước khi bấm Thanh toán.\n• Đội nhóm MMO / Đại lý mua số lượng hoặc cần bản tùy biến riêng vui lòng gửi <code>/hotro Đăng ký đại lý</code> để nhận chiết khấu riêng.\n\nBấm nút bên dưới để xem toàn bộ mã Coupon đang có hiệu lực ngay lúc này!",
+      "quickAction": "coupons",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-refund-warranty",
+      "topic": "Chính sách bảo hành & Hoàn tiền về ví",
+      "patterns": [
+        "hoan tien",
+        "refund",
+        "bao hanh",
+        "doi san pham",
+        "khong dung duoc",
+        "tra lai"
+      ],
+      "answerHtml": "<b>🔄 Chính sách Bảo hành &amp; Hoàn tiền minh bạch:</b>\n• <b>Bảo hành trọn đời bản cập nhật</b> cho các sản phẩm đang duy trì phát triển.\n• Hỗ trợ <b>hoàn 100% số tiền về ví shop</b> nếu sản phẩm gặp lỗi kỹ thuật từ phía shop mà kỹ thuật viên không khắc phục được trong 24 giờ.\n• Gửi yêu cầu kèm mã đơn hàng bằng lệnh: <code>/hotro Hoàn tiền đơn ORD-... [lý do]</code>.",
+      "quickAction": "ticket",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    },
+    {
+      "id": "kb-multi-device-os",
+      "topic": "Hỗ trợ Windows / macOS & Số lượng máy sử dụng",
+      "patterns": [
+        "macbook",
+        "macos",
+        "dien thoai",
+        "android",
+        "ios",
+        "vps",
+        "may ao",
+        "may tinh",
+        "dung duoc may may",
+        "cau hinh"
+      ],
+      "answerHtml": "<b>💻 Tương thích hệ điều hành &amp; VPS:</b>\n• Hầu hết Tool MMO &amp; Mod Game hỗ trợ tốt <b>Windows 10 / 11 (64-bit)</b> và chạy mượt trên <b>VPS Windows</b>.\n• Riêng <b>GhostProfile Anti-Detect Core</b> có sẵn bản cho cả <b>Windows &amp; macOS (Apple Silicon)</b>.\n• Cấu hình khuyến nghị cho tool đa luồng MMO: RAM tối thiểu 8GB (16GB nếu chạy trên 30 luồng) và ổ SSD.",
+      "quickAction": "products",
+      "source": "pretrained",
+      "hitCount": 1,
+      "updatedAt": "2026-12-05T05:37:09.150Z"
+    }
+  ],
+  "unanswered": []
+}

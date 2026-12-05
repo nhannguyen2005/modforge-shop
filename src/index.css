@@ -1,0 +1,626 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+
+  /* UI/UX Pro Max — Aurora SaaS Boutique Typography (100% Vietnamese Support) */
+  --font-display: "Plus Jakarta Sans", "Be Vietnam Pro", -apple-system, sans-serif;
+  --font-sans: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Official Motion Curves (animate skill — exact Emil Kowalski curves) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Luminous Pearl & Soft Glass Surfaces */
+  --bg-canvas: #f8f9fe;
+  --bg-surface: #ffffff;
+  --bg-surface-glass: rgba(255, 255, 255, 0.82);
+  --bg-subtle: #f1f4fc;
+  --bg-muted: #e6ebf7;
+  --bg-input: #ffffff;
+
+  /* High-Contrast Boutique Ink Hierarchy (WCAG AAA/AA Verified) */
+  --ink-primary: #0f172a;
+  --ink-secondary: #334155;
+  --ink-muted: #64748b;
+  --ink-inverse: #ffffff;
+
+  /* Crisp Hairline Borders */
+  --border-subtle: #e5e9f4;
+  --border-glass: rgba(148, 163, 184, 0.24);
+  --border-strong: #cbd5e1;
+  --border-accent: #c7d2fe;
+
+  /* Signature Aurora Boutique Accents (Electric Cobalt → Indigo → Violet) */
+  --accent-primary: #2563eb;
+  --accent-indigo: #4f46e5;
+  --accent-violet: #7c3aed;
+  --accent-primary-hover: #1d4ed8;
+  --accent-primary-text: #4338ca;
+  --accent-primary-soft: #eef2ff;
+  --accent-primary-border: #c7d2fe;
+  --accent-gradient: linear-gradient(135deg, #2563eb 0%, #4f46e5 52%, #7c3aed 100%);
+
+  /* Semantic Status Pills (Clean Light Boutique — High Contrast) */
+  --status-ok: #047857;
+  --status-ok-bg: #ecfdf5;
+  --status-ok-border: #a7f3d0;
+
+  --status-warn: #b45309;
+  --status-warn-bg: #fffbeb;
+  --status-warn-border: #fde68a;
+
+  --status-danger: #be123c;
+  --status-danger-bg: #fff1f2;
+  --status-danger-border: #fecdd3;
+
+  /* Silky Stripe-Grade Multi-Layer Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-card:
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 10px 28px -12px rgba(37, 99, 235, 0.09);
+  --shadow-card-hover:
+    0 4px 12px rgba(15, 23, 42, 0.05),
+    0 22px 44px -14px rgba(79, 70, 229, 0.17);
+  --shadow-modal:
+    0 24px 64px -16px rgba(15, 23, 42, 0.24),
+    0 4px 16px -4px rgba(15, 23, 42, 0.08);
+  --shadow-aurora:
+    0 10px 24px -8px rgba(79, 70, 229, 0.52),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-subtle: var(--bg-subtle);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-brand: var(--accent-primary);
+  --color-brand-hover: var(--accent-primary-hover);
+  --color-brand-soft: var(--accent-primary-soft);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background-color: var(--bg-canvas);
+  background-image:
+    radial-gradient(ellipse 68% 44% at 15% -6%, rgba(124, 58, 237, 0.11), transparent 62%),
+    radial-gradient(ellipse 64% 40% at 88% -4%, rgba(37, 99, 235, 0.12), transparent 60%),
+    radial-gradient(ellipse 46% 32% at 52% 4%, rgba(56, 189, 248, 0.08), transparent 62%);
+  background-repeat: no-repeat;
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-tap-highlight-color: rgba(79, 70, 229, 0.12);
+}
+
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
+  }
+}
+
+a,
+button,
+input,
+select,
+textarea,
+summary,
+[role="tab"] {
+  touch-action: manipulation;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  color: var(--ink-primary);
+  letter-spacing: -0.02em;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+  min-width: 0;
+}
+
+:target,
+:focus {
+  scroll-margin-top: 92px;
+  scroll-margin-bottom: 60px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 100;
+  border-radius: 10px;
+  background: var(--accent-gradient);
+  color: #ffffff;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-aurora);
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.content-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 360px;
+}
+
+/* =========================================================================
+   AURORA SAAS BOUTIQUE SURFACES & CONTROLS
+   ========================================================================= */
+
+.aurora-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+  transition:
+    transform 190ms var(--ease-out),
+    border-color 170ms ease,
+    box-shadow 220ms var(--ease-out),
+    background-color 160ms ease;
+}
+
+.aurora-card-glass {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.84) 100%);
+  border: 1px solid rgba(199, 210, 254, 0.65);
+  border-radius: 20px;
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  box-shadow:
+    0 2px 4px rgba(15, 23, 42, 0.03),
+    0 18px 42px -16px rgba(79, 70, 229, 0.16),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transition:
+    transform 190ms var(--ease-out),
+    border-color 170ms ease,
+    box-shadow 220ms var(--ease-out);
+}
+
+.aurora-spotlight {
+  position: relative;
+  background:
+    radial-gradient(ellipse 90% 65% at 100% 0%, rgba(124, 58, 237, 0.1), transparent 62%),
+    radial-gradient(ellipse 80% 55% at 0% 100%, rgba(37, 99, 235, 0.08), transparent 60%),
+    #ffffff;
+  border: 1px solid rgba(199, 210, 254, 0.85);
+  border-radius: 20px;
+  box-shadow:
+    0 2px 6px rgba(15, 23, 42, 0.04),
+    0 20px 44px -18px rgba(79, 70, 229, 0.18);
+  transition:
+    transform 190ms var(--ease-out),
+    border-color 170ms ease,
+    box-shadow 220ms var(--ease-out);
+}
+
+.aurora-text-gradient {
+  background: linear-gradient(125deg, #1d4ed8 0%, #4f46e5 52%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Tactile Pressable Buttons (:active works on both touch and desktop) */
+.btn-tactile {
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 180ms var(--ease-out),
+    transform 150ms var(--ease-out);
+}
+
+.btn-tactile:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.btn-aurora {
+  cursor: pointer;
+  background: var(--accent-gradient);
+  color: #ffffff;
+  border: 1px solid rgba(79, 70, 229, 0.25);
+  box-shadow: var(--shadow-aurora);
+  transition:
+    filter 160ms ease,
+    box-shadow 190ms var(--ease-out),
+    transform 150ms var(--ease-out);
+}
+
+.btn-aurora:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.btn-boutique {
+  cursor: pointer;
+  background-color: #ffffff;
+  color: var(--ink-primary);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-xs);
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 180ms var(--ease-out),
+    transform 150ms var(--ease-out);
+}
+
+.btn-boutique:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.btn-tint {
+  cursor: pointer;
+  background-color: var(--accent-primary-soft);
+  color: var(--accent-primary-text);
+  border: 1px solid var(--accent-primary-border);
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    transform 150ms var(--ease-out);
+}
+
+.btn-tint:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Media zoom image — strictly transform-only, gated on pointer: fine */
+.media-zoom {
+  transition: transform 280ms var(--ease-out);
+}
+
+/* Pointer-gated hover motion (prevents sticky hover on touch screens) */
+@media (hover: hover) and (pointer: fine) {
+  .aurora-card-interactive:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent-primary-border);
+    box-shadow: var(--shadow-card-hover);
+  }
+
+  .btn-aurora:hover:not(:disabled) {
+    filter: brightness(1.06);
+    box-shadow:
+      0 14px 28px -8px rgba(79, 70, 229, 0.6),
+      inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+
+  .btn-boutique:hover:not(:disabled) {
+    background-color: var(--bg-subtle);
+    border-color: #94a3b8;
+  }
+
+  .btn-tint:hover:not(:disabled) {
+    background-color: #e0e7ff;
+    border-color: #a5b4fc;
+  }
+
+  .group:hover .media-zoom {
+    transform: scale(1.035);
+  }
+}
+
+/* Crisp Boutique Input */
+.aurora-input {
+  border: 1px solid var(--border-strong);
+  background-color: var(--bg-input);
+  color: var(--ink-primary);
+  border-radius: 12px;
+  box-shadow: var(--shadow-xs);
+  transition:
+    border-color 150ms ease,
+    box-shadow 160ms var(--ease-out),
+    background-color 150ms ease;
+}
+
+.aurora-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.aurora-input:hover:not(:disabled) {
+  border-color: #94a3b8;
+}
+
+.aurora-input:focus-visible {
+  border-color: var(--accent-indigo);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.18);
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 1px;
+}
+
+/* Soft Live Status Dot */
+@keyframes beacon-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(1.4);
+  }
+}
+
+.live-beacon {
+  animation: beacon-pulse 2.2s ease-in-out infinite;
+}
+
+/* =========================================================================
+   EXPLICIT COMPONENT MOTION RECIPES (Emil Kowalski Philosophy)
+   ========================================================================= */
+
+/* 1. Modal & Backdrop — Centered scale(0.96) + opacity, enter 250ms / exit 180ms */
+.aurora-backdrop {
+  opacity: 0;
+  transition: opacity 250ms var(--ease-out);
+}
+
+.aurora-backdrop[data-state="open"] {
+  opacity: 1;
+}
+
+.aurora-backdrop[data-state="closed"] {
+  opacity: 0;
+  transition-duration: 180ms;
+}
+
+.aurora-modal {
+  overscroll-behavior: contain;
+  transform-origin: center;
+  opacity: 0;
+  transform: scale(0.96) translateY(6px);
+  transition:
+    opacity 250ms var(--ease-out),
+    transform 250ms var(--ease-out);
+}
+
+.aurora-modal[data-state="open"] {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+.aurora-modal[data-state="closed"] {
+  opacity: 0;
+  transform: scale(0.96) translateY(4px);
+  transition-duration: 180ms;
+}
+
+/* 2. Slide-over Cart Drawer — --ease-drawer enter 420ms, symmetric exit 240ms */
+.aurora-drawer {
+  overscroll-behavior: contain;
+  transform: translateX(100%);
+  transition: transform 420ms var(--ease-drawer);
+}
+
+.aurora-drawer[data-state="open"] {
+  transform: translateX(0);
+}
+
+.aurora-drawer[data-state="closed"] {
+  transform: translateX(100%);
+  transition: transform 240ms var(--ease-out);
+}
+
+/* 3. Toast — Interruptible CSS transition with @starting-style (no keyframes!) */
+.aurora-toast {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity 360ms ease,
+    transform 360ms var(--ease-out);
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(100%) scale(0.97);
+  }
+}
+
+.aurora-toast[data-mounted="false"] {
+  opacity: 0;
+  transform: translateY(100%) scale(0.97);
+}
+
+.aurora-toast[data-exiting="true"] {
+  opacity: 0;
+  transform: translateY(100%) scale(0.97);
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 200ms var(--ease-out);
+}
+
+/* 4. Tab Indicator Clip-Path Overlay */
+.tabs-active-layer {
+  transition: clip-path 240ms var(--ease-in-out);
+  will-change: clip-path;
+}
+
+/* 5. Accordion / Collapse measured height + opacity (200ms --ease-out) */
+.collapse-panel {
+  overflow: hidden;
+  transition:
+    height 200ms var(--ease-out),
+    opacity 200ms var(--ease-out);
+}
+
+.collapse-chevron {
+  transition: transform 200ms var(--ease-out);
+}
+
+/* 6. Non-uniform Stagger Group Entrance */
+@keyframes aurora-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gentle-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.aurora-enter {
+  animation: aurora-rise 300ms var(--ease-out) both;
+}
+
+.aurora-stagger > *:nth-child(2) {
+  animation-delay: 45ms;
+}
+.aurora-stagger > *:nth-child(3) {
+  animation-delay: 85ms;
+}
+.aurora-stagger > *:nth-child(4) {
+  animation-delay: 120ms;
+}
+.aurora-stagger > *:nth-child(5) {
+  animation-delay: 150ms;
+}
+.aurora-stagger > *:nth-child(6) {
+  animation-delay: 175ms;
+}
+
+/* 7. Marketing-only Once Scroll Reveal */
+.scroll-reveal {
+  opacity: 0;
+  clip-path: inset(0 0 18% 0);
+  transform: translateY(10px);
+  transition:
+    opacity 460ms var(--ease-in-out),
+    clip-path 520ms var(--ease-in-out),
+    transform 460ms var(--ease-out);
+}
+
+.scroll-reveal[data-visible="true"] {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+  transform: translateY(0);
+}
+
+/* Accessible focus ring (WCAG 2.2 AA) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent-indigo);
+  outline-offset: 2px;
+}
+
+/* Light Boutique Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border: 2px solid var(--bg-canvas);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Reduced Motion: gentle opacity-only transitions */
+@media (prefers-reduced-motion: reduce) {
+  .aurora-enter {
+    animation-name: gentle-fade;
+    animation-duration: 180ms;
+    animation-delay: 0ms !important;
+  }
+
+  .live-beacon {
+    animation: none;
+  }
+
+  .aurora-modal,
+  .aurora-modal[data-state="open"],
+  .aurora-modal[data-state="closed"] {
+    transform: none !important;
+    transition: opacity 160ms ease;
+  }
+
+  .aurora-drawer {
+    transform: none !important;
+    opacity: 0;
+    transition: opacity 180ms ease;
+  }
+
+  .aurora-drawer[data-state="open"] {
+    opacity: 1;
+  }
+
+  .aurora-drawer[data-state="closed"] {
+    opacity: 0;
+  }
+
+  .aurora-toast,
+  .aurora-toast[data-mounted="false"],
+  .aurora-toast[data-exiting="true"] {
+    transform: none !important;
+    transition: opacity 180ms ease;
+  }
+
+  .scroll-reveal,
+  .scroll-reveal[data-visible="true"] {
+    clip-path: none !important;
+    transform: none !important;
+    transition: opacity 200ms ease;
+  }
+
+  .tabs-active-layer {
+    transition-duration: 0ms;
+  }
+
+  .aurora-card-interactive:hover,
+  .btn-aurora:active,
+  .btn-boutique:active,
+  .btn-tint:active,
+  .btn-tactile:active,
+  .group:hover .media-zoom {
+    transform: none !important;
+  }
+}

@@ -1,0 +1,23 @@
+# Logs & Environment Secrets
+.env
+.env.*
+!.env.example
+telegram-bot/.env
+telegram-bot/.env.*
+!telegram-bot/.env.example
+
+# Dependencies & Build Artifacts
+node_modules/
+telegram-bot/node_modules/
+dist/
+telegram-bot/dist/
+
+# Local AI Agent Tooling
+.agents/
+.claude/
+skills-lock.json
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+
